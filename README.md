@@ -7,3 +7,12 @@
 Технологии: HTML5, CSS3 (методология БЭМ, flex, абсолютное позиционирование), normalize.css.
 
 Запуск: открыть `index.html` в браузере.
+
+## Ссылки
+
+- Репозиторий: https://github.com/Matbeyka2003/nauchitsya-uchitsya-matvey_pi231v
+
+## Ссылки
+
+- Репозиторий: https://github.com/Matbeyka2003/nauchitsya-uchitsya-matvey_pi231v
+- Опубликованный проект: https://matbeyka2003.github.io/nauchitsya-uchitsya-matvey_pi231v/
